@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dogy | premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Start Screen Overlay -->
+    <div id="start-screen" class="start-screen">
+        <div class="glass-orb"></div>
+        <div class="start-content">
+            <h1 class="main-title">D O G Y</h1>
+            <p class="start-sub">[ touch the soul ]</p>
+            <div class="social-nav start-socials">
+                <a href="https://www.youtube.com/channel/UCc-euhHzR6q5fCfh-9w5ovQ" target="_blank" class="nav-item yt-btn">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.tiktok.com/@aimmer_dogy" target="_blank" class="nav-item tt-btn">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Background -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="background-wrap">
+        <img src="assets/background.png" alt="Background" class="bg-layer">
+        <div class="vignette"></div>
+    </div>
+
+    <!-- Interface -->
+    <main class="viewport">
+        <header class="persistent-header">
+            <h1 class="header-logo">D O G Y</h1>
+        </header>
+
+        <div id="profile-card" class="card-container hidden">
+            <div class="liquid-glow"></div>
+            <div class="card-content">
+                <div class="profile-section">
+                    <div class="left-col">
+                        <div class="avatar-area">
+                            <div class="avatar-outer">
+                                <img src="assets/avatar.png" alt="Avatar" class="avatar-img">
+                                <div class="presence online"></div>
+                            </div>
+                        </div>
+                        <div class="identity">
+                            <h1 id="profile-name"></h1>
+                            <p class="username">dogdog10 • Sunny/sunless</p>
+                            <div class="status-msg">
+                                <i class="fas fa-moon"></i> <span>im broke</span>
+                            </div>
+                            <div class="social-nav">
+                                <a href="https://www.youtube.com/channel/UCc-euhHzR6q5fCfh-9w5ovQ" target="_blank" class="nav-item yt-btn">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="https://www.tiktok.com/@aimmer_dogy" target="_blank" class="nav-item tt-btn">
+                                    <i class="fab fa-tiktok"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-col">
+                        <div class="about-me">
+                            <h3>ABOUT ME</h3>
+                            <p id="profile-bio" class="bio-text"></p>
+                        </div>
+
+                        <div class="dynamic-widgets">
+                            <div class="widget discord">
+                                <div class="w-head">
+                                    <i class="fab fa-discord"></i>
+                                    <span>ONLINE</span>
+                                </div>
+                                <div class="w-body">
+                                    <div class="act-icon"><i class="fas fa-gamepad"></i></div>
+                                    <div class="act-info">
+                                        <p class="act-name">Rust</p>
+                                        <p class="act-stat">01:23:45 elapsed</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="widget spotify">
+                                <div class="w-head">
+                                    <i class="fab fa-spotify"></i>
+                                    <span>SPOTIFY</span>
+                                </div>
+                                <div class="w-body">
+                                    <div class="act-icon spot-icon"><i class="fas fa-music"></i></div>
+                                    <div class="act-info">
+                                        <p class="act-name">woopaa</p>
+                                        <p class="act-stat">on Assets</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <div class="media-footer">
+                        <div class="player-bar">
+                            <button id="play-btn" class="icon-btn"><i class="fas fa-play"></i></button>
+                            <div class="track-progress">
+                                <div id="progress-indicator" class="track-fill"></div>
+                            </div>
+                            <div class="volume-container">
+                            <button id="mute-btn" class="icon-btn"><i class="fas fa-volume-up"></i></button>
+                            <input type="range" id="vol-control" min="0" max="1" step="0.01" value="0.25">
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <audio id="bg-audio" loop>
+        <source src="assets/audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
